@@ -1,2 +1,3 @@
-github: [2298741867]
-custom: ["https://github.com/sponsors/2298741867"]
+# Numeric GitHub logins must be quoted so YAML keeps them as strings.
+# github.com/sponsors/<user> is configured with the github key, not a custom URL.
+github: ["2298741867"]
